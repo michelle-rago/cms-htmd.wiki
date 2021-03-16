@@ -17,7 +17,6 @@ List of sessions for NASA in order of priority (procurement-related sessions dep
         <li><a href="/rubric/pf-low-2/">Vendor management (procurement)</a></li>
         <li><a href="/rubric/id-medium-3/">Monitoring (iterative dev)</a></li>
         <li><a href="/rubric/id-low-1/">Open source (iterative dev)</a></li>
-<br>
         <li><a href="/rubric/id-high-3/">Testing (iterative dev)</a></li>
         <li><a href="/rubric/id-medium-1/">Putting software into production (iterative dev)</a></li>
         <li><a href="/rubric/pf-medium-1/">Managing data (procurement)</a></li>
